@@ -1,8 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item
-        android:width="66dp"
-        android:height="66dp"
-        android:drawable="@drawable/ic_launcher_art_1796470033884"
-        android:gravity="center" />
-</layer-list>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Interwoven, monochrome ZUMS knot mark. Kept inside the adaptive-icon safe zone. -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M54,15 C42,15 34,23 34,35 L34,43 C34,51 28,56 21,60 C14,64 13,74 19,81 C25,88 35,88 42,83 L48,79" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M54,15 C66,15 74,23 74,35 L74,43 C74,51 80,56 87,60 C94,64 95,74 89,81 C83,88 73,88 66,83 L60,79" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M19,27 C25,20 35,20 42,25 L48,29 M89,27 C83,20 73,20 66,25 L60,29" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,38 L76,38 L76,45 L45,70 L76,70 L76,78 L31,78 L31,71 L62,46 L32,46 Z" />
+</vector>
