@@ -35,13 +35,7 @@ jobs:
         run: ./gradlew :app:lintDebug
 
       - name: Prepare Debug Keystore
-        run: |
-          keytool -genkeypair -v \\
-            -keystore debug.keystore \\
-            -alias androiddebugkey \\
-            -keyalg RSA -keysize 2048 -validity 10000 \\
-            -storepass android -keypass android \\
-            -dname "CN=Android Debug,O=Android,C=US"
+        run: keytool -genkeypair -v -keystore debug.keystore -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 -storepass android -keypass android -dname "CN=Android Debug,O=Android,C=US"
 
       - name: Build Debug APK
         run: ./gradlew :app:assembleDebug
@@ -53,13 +47,7 @@ jobs:
           if [ -n "$SIGNING_KEYSTORE_BASE64" ]; then
             echo "$SIGNING_KEYSTORE_BASE64" | base64 --decode > my-upload-key.jks
           elif [ ! -f my-upload-key.jks ]; then
-            keytool -genkeypair -v \\
-              -keystore my-upload-key.jks \\
-              -alias upload \\
-              -keyalg RSA -keysize 2048 -validity 3650 \\
-              -storepass "${{ secrets.STORE_PASSWORD || 'ci-ephemeral-pass' }}" \\
-              -keypass "${{ secrets.KEY_PASSWORD || 'ci-ephemeral-pass' }}" \\
-              -dname "CN=OfflineChatCI,O=OfflineChat,C=US"
+            keytool -genkeypair -v -keystore my-upload-key.jks -alias upload -keyalg RSA -keysize 2048 -validity 3650 -storepass "${{ secrets.STORE_PASSWORD || 'ci-ephemeral-pass' }}" -keypass "${{ secrets.KEY_PASSWORD || 'ci-ephemeral-pass' }}" -dname "CN=OfflineChatCI,O=OfflineChat,C=US"
           fi
 
       - name: Build Release APK
