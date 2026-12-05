@@ -1,0 +1,6 @@
+{
+  "name": "Offline Chat",
+  "description": "Private, offline-first Android AI assistant powered by local Gemma GGUF models via llama.cpp with persistent conversations, editable memory, local voice and documents, and permission-controlled Android agent tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

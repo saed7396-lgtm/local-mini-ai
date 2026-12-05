@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Offline Chat</string>
+    <string name="accessibility_service_description">Optional user-authorized assistant navigation helper for Offline Chat. Disabled by default and never captures passwords or private input.</string>
+    <string name="notification_listener_description">Optional user-authorized notification summary access for Offline Chat. Disabled by default and only reads recent notification headers when explicitly invoked.</string>
+</resources>
