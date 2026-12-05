@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ZUMS is an offline-first Android AI chat app for running compatible GGUF language models locally on your device.">
+  <meta name="keywords" content="ZUMS, ZUMS Offline AI, offline AI Android, local LLM Android, Gemma Android, GGUF, llama.cpp">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ZUMS Offline AI for Android">
+  <meta property="og:description" content="Run compatible AI language models locally on your Android device.">
+  <title>ZUMS Offline AI for Android</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #090909; color: #f3f3f3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 28px 18px; }
+    main { width: min(720px, 100%); }
+    .mark { width: 58px; height: 58px; display: grid; place-items: center; border: 1px solid #555; border-radius: 17px; font-size: 30px; font-weight: 800; letter-spacing: -5px; padding-right: 5px; }
+    h1 { margin: 24px 0 8px; font-size: clamp(2.4rem, 8vw, 4.5rem); letter-spacing: -.07em; }
+    .tagline { color: #b7b7b7; font-size: 1.15rem; line-height: 1.6; max-width: 580px; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 34px; }
+    a { color: #fff; text-underline-offset: 4px; }
+    .primary { background: #f3f3f3; color: #111; padding: 12px 17px; border-radius: 9px; text-decoration: none; font-weight: 700; }
+    section { border-top: 1px solid #303030; padding: 20px 0; }
+    h2 { font-size: 1.05rem; margin: 0 0 9px; }
+    p, li { color: #b7b7b7; line-height: 1.65; }
+    ul { padding-left: 20px; }
+    footer { border-top: 1px solid #303030; padding-top: 18px; color: #888; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark" aria-label="ZUMS mark">Z</div>
+    <h1>ZUMS</h1>
+    <p class="tagline">Offline-first AI chat for Android. Run compatible GGUF language models locally on your device, with optional online tools when you choose to use them.</p>
+    <div class="links">
+      <a class="primary" href="https://github.com/saed7396-lgtm/local-mini-ai/releases">Get the latest APK</a>
+      <a href="https://github.com/saed7396-lgtm/local-mini-ai">Source code</a>
+    </div>
+    <section>
+      <h2>Local AI. Your device.</h2>
+      <p>ZUMS is built with Kotlin and Jetpack Compose and uses llama.cpp through Llamatik. It supports compatible GGUF models, including Gemma. The app does not include model weights, so you import a compatible model separately.</p>
+    </section>
+    <section>
+      <h2>Designed for offline use</h2>
+      <ul>
+        <li>On-device model inference and local conversations.</li>
+        <li>Local notes, memory and supported document tools.</li>
+        <li>Optional network tools that are separate from local inference.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Open source</h2>
+      <p>ZUMS source code is available under the Apache License 2.0. Contributions and constructive bug reports are welcome.</p>
+      <p><a href="https://github.com/saed7396-lgtm/local-mini-ai/blob/main/LICENSE">Read the license</a> · <a href="https://github.com/saed7396-lgtm/local-mini-ai/blob/main/README.md">Documentation and setup</a></p>
+    </section>
+    <footer>Independent open-source Android project · ZUMS</footer>
+  </main>
+</body>
+</html>
